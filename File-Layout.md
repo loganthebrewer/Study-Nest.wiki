@@ -19,7 +19,8 @@ The contents of this folder are ‘protected’ and cannot be accessed until the
 
 ---
 
-# [Components/](Components)
+# [src/Components/](Components)
+Place any reusable code components in here.
 
 
 ---
