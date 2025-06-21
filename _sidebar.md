@@ -2,5 +2,5 @@
 
 ## Components
 
-[[components]]
-[[Themed.tsx]]
+[[Components/components]]
+[[Components/Themed.tsx]]
