@@ -19,6 +19,11 @@ The contents of this folder are ‘protected’ and cannot be accessed until the
 
 ---
 
+# [Components/](Components)
+
+
+---
+
 # assets/
 Fonts go in assets/Fonts, any images go in assets/images
 
