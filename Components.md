@@ -1,6 +1,2 @@
-<details>
-<summary>Themed.tsx</summary>
-
-test
-
-</details>
+# List of Components
+[[Themed.tsx]]
