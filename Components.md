@@ -1,2 +1,2 @@
 # List of Components
-[[Themed.tsx]]
+- [[Themed.tsx]]
