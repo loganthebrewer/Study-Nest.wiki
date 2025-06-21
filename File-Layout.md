@@ -1,1 +1,7 @@
-File layout
+# Root directory
+The root directory contains some files and folders that are automatically created to configure the project. Only a few of the files in the root directory are relevant, including:
+## tsconfig.json
+You don’t need to touch this for the most part, but it does contain configuration for path aliases, which are very useful.
+### Path Aliases
+Path aliases allow you to create universal ‘shortcuts’ for file paths rather than using relative file paths. For instance, if you want to access src/components/Themed.tsx from within the (tabs) folder, you can type ‘@components/themed’ rather than ‘../../components/themed’. 
+To create a path alias, add an entry to the paths field in the tsconfig.json. Keep in mind that the file paths within this folder are relative to the root folder.
